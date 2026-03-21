@@ -1,4 +1,4 @@
-# DFIR Module 2: Forensic Copy Project
+# DF Module 2: Forensic Copy Project
 
 ## 📌 Project Overview
 In this project, I demonstrated how to create and verify a forensic copy of digital evidence using PowerShell and SHA256 hashing.
